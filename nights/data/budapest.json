@@ -5,14 +5,10 @@
  "tz": "Europe/Budapest",
  "window": {
   "from": "2026-12-15",
-  "to": "2026-12-17"
+  "to": "2026-12-16"
  },
- "note": "Your trip: Tue 15 to Thu 17 Dec. Midweek has few club nights, so this mixes concerts, jazz, ballet and Christmas markets. Thursday is the party night (Shantel on A38, then Loud Cloud at Toldi). Bars and markets are open every night.",
+ "note": "Your trip: Tue 15 and Wed 16 Dec. Midweek has almost no club parties, so the nights are concerts, jazz and ballet, then ruin bars. Instant-Fogas runs dance floors till 06:00 every night, and the Christmas markets are free.",
  "sources": [
-  [
-   "A38",
-   "https://www.a38.hu/en/"
-  ],
   [
    "Müpa",
    "https://mupa.hu/en/"
@@ -30,16 +26,12 @@
    "https://www.barbanegra.hu/en/"
   ],
   [
-   "Resident Advisor Budapest",
-   "https://ra.co/events/hu/budapest"
-  ],
-  [
    "Turbina",
    "https://turbinabudapest.hu/events"
   ],
   [
-   "Budapest Christmas",
-   "https://budapestchristmas.com/"
+   "Akvárium Klub",
+   "https://akvariumklub.hu/en/events/"
   ]
  ],
  "events": [
@@ -70,6 +62,25 @@
      "label": "Týr – Hold the Heathen Hammer High"
     }
    ]
+  },
+  {
+   "id": "bazsa-advent",
+   "date": "2026-12-15",
+   "time": "Doors 19:00",
+   "title": "bazsa: MÉGIS FÉNY Advent concert",
+   "genre": "Live / Rock",
+   "score": 3.4,
+   "venue": "Akvárium Klub (Small Hall)",
+   "area": "Deák tér, District V",
+   "addr": "Erzsébet tér 12",
+   "lineup": "bazsa",
+   "desc": "Advent concert by a Hungarian singer-songwriter in the small hall of Akvárium, right next to the Christmas markets.",
+   "link": "https://akvariumklub.hu/en/events/bazsa-megis-feny-adventi-koncert/",
+   "price": "Not listed publicly · +6% fee, 600 HUF cloakroom",
+   "artists": [
+    "bazsa"
+   ],
+   "vids": []
   },
   {
    "id": "nutcracker-15",
@@ -297,178 +308,9 @@
    "artists": []
   },
   {
-   "id": "shantel",
-   "date": "2026-12-17",
-   "time": "Gate 19:00 · show 20:00",
-   "title": "Shantel & Bucovina Club Soundsystem + Bori-diszkó",
-   "genre": "Balkan / Global",
-   "score": 4.6,
-   "venue": "A38 Ship",
-   "area": "Buda riverside",
-   "addr": "A38 Hajó, Petőfi híd (Buda side)",
-   "lineup": "Shantel & Bucovina Club Soundsystem (DE), then Best of Bori-diszkó party",
-   "desc": "Top pick. Balkan brass-beat party on a ship on the Danube, then a Hungarian disco party after the show.",
-   "link": "https://www.a38.hu/en/program/shantel-bucovina-club-soundsystem-de-31120",
-   "price": "7,900 HUF presale · dinner ticket 9,000 HUF",
-   "artists": [
-    "Shantel"
-   ],
-   "sp": {
-    "Shantel": "0F8l1raRpXvRCsTrfSVocA"
-   },
-   "vids": [
-    {
-     "id": "wFuuuqBcEVM",
-     "label": "Shantel – Disko Partizani"
-    }
-   ]
-  },
-  {
-   "id": "loud-cloud",
-   "date": "2026-12-17",
-   "time": "22:00–05:00",
-   "title": "Loud Cloud",
-   "genre": "House",
-   "score": 3.8,
-   "venue": "Toldi Klub",
-   "area": "District V, centre",
-   "addr": "Bajcsy-Zsilinszky út 36–38",
-   "lineup": "AIRKEY b2b Gary More, Benkane, Levi Gava, MRENA, Solektiv, some1",
-   "desc": "The real club night of the trip: local house DJs in a small central cinema-basement club, till 5am.",
-   "link": "https://ra.co/events/2589394",
-   "price": "2,500 HUF before midnight · 3,500 HUF door / after midnight",
-   "artists": [
-    "Benkane",
-    "Levi Gava",
-    "MRENA"
-   ],
-   "vids": []
-  },
-  {
-   "id": "xmas-oratorio",
-   "date": "2026-12-17",
-   "time": "19:30",
-   "title": "Christmas Concert: Bach Christmas Oratorio 1–2, Honegger",
-   "genre": "Classical",
-   "score": 4.1,
-   "venue": "Müpa, Béla Bartók Concert Hall",
-   "area": "District IX, riverside",
-   "addr": "Komor Marcell u. 1",
-   "lineup": "Hungarian National Philharmonic & Choir",
-   "desc": "Festive Bach in the city's best hall. A good dressed-up evening before the A38 party.",
-   "link": "https://mupa.hu/program/komolyzene-opera-szinhaz/karacsonyi-koncert-2026-12-17_19-30-bbnh",
-   "price": "6,500–14,000 HUF",
-   "vids": [],
-   "artists": []
-  },
-  {
-   "id": "nutcracker-17",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "title": "The Nutcracker (Hungarian National Ballet)",
-   "genre": "Ballet",
-   "score": 4.4,
-   "venue": "Hungarian State Opera",
-   "area": "Andrássy út",
-   "addr": "Andrássy út 22",
-   "lineup": "Hungarian National Ballet, Eagling–Solymosi production",
-   "desc": "Second chance to see it, earlier start. Official shop only.",
-   "link": "https://opera.jegy.hu/program/a-diotoro-160366?lang=en",
-   "price": "Not listed publicly · official shop only (resale is much higher)",
-   "vids": [
-    {
-     "id": "K-2NZIBoX2A",
-     "label": "Hungarian State Opera – The Nutcracker trailer"
-    }
-   ],
-   "artists": []
-  },
-  {
-   "id": "korb-thad",
-   "date": "2026-12-17",
-   "time": "18:30 & 21:00",
-   "title": "MAO Meets the Masters: Attila Korb meets Thad Jones",
-   "genre": "Jazz",
-   "score": 3.9,
-   "venue": "Opus Jazz Club (BMC)",
-   "area": "District IX",
-   "addr": "Mátyás u. 8",
-   "lineup": "Modern Art Orchestra, Attila Korb (trombone)",
-   "desc": "Big band night playing new pieces around Thad Jones' music. Two shows, pick the late one.",
-   "link": "https://opusjazzclub.hu/en/concerts/mao-meets-the-masters-attila-korb-meets-thad-jones-hu-2100",
-   "price": "Not listed publicly · shown at checkout",
-   "artists": [
-    "Modern Art Orchestra"
-   ],
-   "vids": [
-    {
-     "id": "RjynjJWWl94",
-     "label": "Thad Jones – Fingers (music on the program)"
-    }
-   ]
-  },
-  {
-   "id": "bjc-gyemant",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "title": "Gyémánt Bálint Trio",
-   "genre": "Jazz",
-   "score": 3.7,
-   "venue": "Budapest Jazz Club",
-   "area": "District XIII",
-   "addr": "Hollán Ernő u. 7",
-   "lineup": "Gyémánt Bálint Trio",
-   "desc": "Modern jazz guitar trio from one of Hungary's best young players.",
-   "link": "https://bjc.jegymester.hu/?preferredLanguage=en",
-   "price": "Not listed publicly · shown at checkout",
-   "artists": [
-    "Gyémánt Bálint"
-   ],
-   "vids": [
-    {
-     "id": "acHIVhoN4hs",
-     "label": "Gyémánt Bálint Trio at Budapest Jazz Club"
-    }
-   ]
-  },
-  {
-   "id": "gospel-basilica",
-   "date": "2026-12-17",
-   "time": "16:45",
-   "title": "Free gospel concert at the Advent Basilica market",
-   "genre": "Christmas",
-   "score": 3.4,
-   "venue": "Advent Bazilika stage",
-   "area": "District V",
-   "addr": "Szent István tér",
-   "lineup": "Toldi Viki & Dani János Jr.",
-   "desc": "Free outdoor set at the market stage. Grab mulled wine and stay for the light show on the basilica.",
-   "link": "https://budapestchristmas.com/budapest-christmas-market-concerts-programme-2026",
-   "price": "Free",
-   "vids": [],
-   "artists": []
-  },
-  {
-   "id": "turbina-decks",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "title": "Techno Symposium / Open Decks with Radish Radio",
-   "genre": "Techno",
-   "score": 3.0,
-   "venue": "Turbina Klubszoba",
-   "area": "District VIII",
-   "addr": "See event page",
-   "lineup": "Open decks, beginner DJs",
-   "desc": "Low-key early-evening open-decks session. Bring a USB if you want to play.",
-   "link": "https://turbinabudapest.hu/events",
-   "price": "Not listed publicly · shown at checkout",
-   "vids": [],
-   "artists": []
-  },
-  {
    "id": "vorosmarty",
    "date": "2026-12-15",
-   "end": "2026-12-17",
+   "end": "2026-12-16",
    "time": "11:00–21:00",
    "title": "Vörösmarty Classic Christmas Market",
    "genre": "Christmas",
@@ -491,7 +333,7 @@
   {
    "id": "bazilika-market",
    "date": "2026-12-15",
-   "end": "2026-12-17",
+   "end": "2026-12-16",
    "time": "Daily till late evening",
    "title": "Advent Bazilika Christmas Market",
    "genre": "Christmas",
@@ -514,7 +356,7 @@
   {
    "id": "szimpla",
    "date": "2026-12-15",
-   "end": "2026-12-17",
+   "end": "2026-12-16",
    "time": "Till 04:00",
    "title": "Szimpla Kert",
    "genre": "Bar",
@@ -537,7 +379,7 @@
   {
    "id": "instant-fogas",
    "date": "2026-12-15",
-   "end": "2026-12-17",
+   "end": "2026-12-16",
    "time": "Till 06:00",
    "title": "Instant-Fogas",
    "genre": "Bar",
@@ -560,7 +402,7 @@
   {
    "id": "boutiq",
    "date": "2026-12-15",
-   "end": "2026-12-17",
+   "end": "2026-12-16",
    "time": "Evenings",
    "title": "Boutiq'Bar",
    "genre": "Bar",
@@ -578,7 +420,7 @@
   {
    "id": "mazel-tov",
    "date": "2026-12-15",
-   "end": "2026-12-17",
+   "end": "2026-12-16",
    "time": "Evenings",
    "title": "Mazel Tov",
    "genre": "Bar",
