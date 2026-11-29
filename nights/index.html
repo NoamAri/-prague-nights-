@@ -179,7 +179,14 @@ const GENRES = {
   "Hip-hop / House": {c:"#ffd36b", art:"jag"},
   "Retro":     {c:"#ff9f6b", art:"dots"},
   "EDM":       {c:"#ff7ad9", art:"rays"},
-  "Club night":{c:"#8fd3ff", art:"dots"}
+  "Club night":{c:"#8fd3ff", art:"dots"},
+  "Balkan / Global":{c:"#ff9f6b", art:"confetti"},
+  "Classical": {c:"#c69bff", art:"rings"},
+  "Ballet":    {c:"#ff7ad9", art:"rings"},
+  "Jazz":      {c:"#ffd36b", art:"wave"},
+  "Folk / Dance":{c:"#ff9f6b", art:"jag"},
+  "Christmas": {c:"#7dffb2", art:"confetti"},
+  "Bar":       {c:"#8fd3ff", art:"dots"}
 };
 const map = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q + ", " + (CITY ? CITY.name : ""));
 
@@ -192,7 +199,8 @@ const isoIn = (tz, plus=0) => { const d = new Date(Date.now() + plus*864e5); ret
 let TODAY = isoIn("UTC"), END = isoIn("UTC", 13), WEEKS = [];
 
 
-const weekOf = e => WEEKS.findIndex(w => e.date >= w[0] && e.date <= w[1]);
+const inSlot = (e, w) => !!w && e.date <= w[1] && (e.end || e.date) >= w[0];
+const weekOf = e => WEEKS.findIndex(w => inSlot(e, w));
 const dayLabel = d => { const x = new Date(d + "T12:00:00"); return `${WD[x.getDay()]} ${x.getDate()} ${MO[x.getMonth()]}`; };
 let state = {sort:"date", day:"all", genre:"all", city:"prague"};
 try{ const s = JSON.parse(localStorage.getItem("nights-state")||"null"); if(s) state = {...state,...s}; }catch(e){}
@@ -209,7 +217,7 @@ function renderControls(){
   [["date","Date"],["score","Pick score"],["genre","Genre"]].forEach(([k,l]) =>
     s.append(chip(l, state.sort===k, ()=>{state.sort=k; update();})));
   const d = document.getElementById("dayRow"); d.replaceChildren();
-  [["all","All"], ...WEEKS.map((w,i)=>[i,w[2]]).filter(([i]) => EVENTS.some(e => weekOf(e)===i && inWindow(e)))].forEach(([k,l]) =>
+  [["all","All"], ...WEEKS.map((w,i)=>[i,w[2]]).filter(([i]) => EVENTS.some(e => inSlot(e, WEEKS[i]) && inWindow(e)))].forEach(([k,l]) =>
     d.append(chip(l, String(state.day)===String(k), ()=>{state.day=k; update();})));
   const g = document.getElementById("genreRow"); g.replaceChildren();
   const used = [...new Set(EVENTS.filter(inWindow).map(e=>e.genre))];
@@ -335,12 +343,14 @@ function card(ev){
 
 function update(){
   save(); renderControls();
-  let list = EVENTS.filter(e => inWindow(e) && (state.day==="all" || weekOf(e)==state.day) && (state.genre==="all" || e.genre===state.genre));
+  let list = EVENTS.filter(e => inWindow(e) && (state.day==="all" || inSlot(e, WEEKS[state.day])) && (state.genre==="all" || e.genre===state.genre));
   const out = document.getElementById("out"); out.replaceChildren();
-  if(!list.length){ out.innerHTML = `<p class="empty">Nothing matches that week and genre. Try "All".</p>`; return; }
+  if(!list.length){ out.innerHTML = `<p class="empty">Nothing matches that day and genre. Try "All".</p>`; return; }
   const byDate = (a,b)=> a.day-b.day || b.score-a.score;
   if(state.sort==="date"){
     list.sort(byDate);
+    const multi = e => e.end && e.end > e.date;
+    const every = list.filter(multi); list = list.filter(e => !multi(e));
     const days = [...new Set(list.map(e=>e.day))];
     days.forEach(d=>{
       const h = document.createElement("div"); h.className="daybar";
@@ -350,6 +360,12 @@ function update(){
       list.filter(e=>e.day===d).forEach(e=>l.append(card(e)));
       out.append(h,l);
     });
+    if(every.length){
+      const h = document.createElement("div"); h.className="daybar";
+      h.innerHTML = `Every night <small>${every.length} bars, markets & multi-day</small>`;
+      const l = document.createElement("div"); l.className="list";
+      every.forEach(e=>l.append(card(e))); out.append(h,l);
+    }
   } else if(state.sort==="genre"){
     list.sort((a,b)=> a.genre.localeCompare(b.genre) || b.score-a.score);
     [...new Set(list.map(e=>e.genre))].forEach(gn=>{
@@ -370,7 +386,16 @@ function update(){
 
 const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const inWindow = e => { const last = e.end || e.date; return last >= TODAY && e.date <= END; };
-function setWindow(tz){
+function setWindow(tz, win){
+  document.querySelectorAll(".lbl").forEach(x => { if(x.textContent==="Week"||x.textContent==="Day") x.textContent = win ? "Day" : "Week"; });
+  if(win && win.from && win.to){
+    const today = isoIn(tz);
+    TODAY = today > win.from ? today : win.from; END = win.to; WEEKS = [];
+    for(let d = new Date(win.from+"T12:00:00"); d.toISOString().slice(0,10) <= win.to; d.setDate(d.getDate()+1)){
+      const iso = d.toISOString().slice(0,10); WEEKS.push([iso, iso, dayLabel(iso)]);
+    }
+    return;
+  }
   TODAY = isoIn(tz); END = isoIn(tz, 13);
   const d7 = isoIn(tz, 6), d8 = isoIn(tz, 7);
   WEEKS = [[TODAY, d7, "This week"], [d8, END, "Next week"]];
@@ -383,7 +408,7 @@ async function loadCity(slug){
   catch(e){ out.innerHTML = '<p class="empty">Couldn\'t load this city. Check your connection and try again.</p>'; return; }
   CITY = c; EVENTS = c.events.map(e => ({...e, day:+e.date.replaceAll("-","")}));
   state.city = slug; state.day = "all"; state.genre = "all";
-  setWindow(c.tz);
+  setWindow(c.tz, c.window);
   document.getElementById("cityName").textContent = c.name;
   document.title = `${c.name} Nights`;
   const fmt = d => { const x = new Date(d + "T12:00:00"); return `${x.getDate()} ${MO[x.getMonth()]}`; };
