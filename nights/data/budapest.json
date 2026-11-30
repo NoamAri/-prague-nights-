@@ -7,7 +7,7 @@
   "from": "2026-12-15",
   "to": "2026-12-16"
  },
- "note": "Your trip: Tue 15 and Wed 16 Dec. Midweek has almost no club parties, so the nights are concerts, jazz and ballet, then ruin bars. Instant-Fogas runs dance floors till 06:00 every night, and the Christmas markets are free.",
+ "note": "Your trip: Tue 15 and Wed 16 Dec. Midweek has almost no club parties and the Sparty bath party is Saturdays only. Best plan: thermal bath at dusk (sunset ~16:00), concert or show, then ruin bars. Instant-Fogas and Morrison's 2 run dance floors late every night.",
  "sources": [
   [
    "Müpa",
@@ -32,6 +32,14 @@
   [
    "Akvárium Klub",
    "https://akvariumklub.hu/en/events/"
+  ],
+  [
+   "Széchenyi Bath",
+   "https://www.szechenyibath.hu/opening-hours"
+  ],
+  [
+   "BKK festive vehicles",
+   "https://bkk.hu/unnepijaratok"
   ]
  ],
  "events": [
@@ -434,8 +442,175 @@
    "price": "Food and cocktails, prices on the menu",
    "vids": [],
    "artists": []
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [],
+   "artists": [],
+   "id": "szechenyi",
+   "time": "Till 20:00 · outdoor pools till 19:40",
+   "title": "Széchenyi Thermal Bath after dark",
+   "genre": "Thermal bath",
+   "score": 4.6,
+   "venue": "Széchenyi Thermal Bath",
+   "area": "City Park, District XIV",
+   "addr": "Állatkerti krt. 9–11",
+   "lineup": "3 outdoor pools, 15 indoor pools, saunas",
+   "desc": "Sunset is around 16:00 in December, so go from 16:30 and soak in the steaming outdoor pools in the dark. No Sparty midweek (Saturdays only).",
+   "link": "https://tickets.szechenyibath.hu/product/2073",
+   "price": "~13,200 HUF weekday with locker"
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [],
+   "artists": [],
+   "id": "rudas",
+   "time": "Pools 06:00–20:00 · wellness till 22:00",
+   "title": "Rudas Bath rooftop pool at dusk",
+   "genre": "Thermal bath",
+   "score": 4.5,
+   "venue": "Rudas Thermal Bath",
+   "area": "Gellért Hill, Buda riverside",
+   "addr": "Döbrentei tér 9",
+   "lineup": "Rooftop panorama pool, 16th-century Turkish bath",
+   "desc": "Hot rooftop pool right over the Danube. Arrive around 15:00 to catch sunset over the bridges, then the Ottoman dome downstairs. Night bathing is Fri/Sat only.",
+   "link": "https://www.budapestbylocals.com/rudas-bath",
+   "price": "12,000 HUF all-zones (Mon–Thu)"
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [],
+   "artists": [],
+   "id": "ice-rink",
+   "time": "Evenings · check hours",
+   "title": "City Park Ice Rink",
+   "genre": "Activity",
+   "score": 4.2,
+   "venue": "Városligeti Műjégpálya",
+   "area": "City Park, District XIV",
+   "addr": "Olof Palme sétány 5",
+   "lineup": "12,000 m² open-air rink in front of Vajdahunyad Castle",
+   "desc": "One of Europe's biggest outdoor rinks, lit up under the castle. Skate rental on site. Pairs well with Széchenyi next door.",
+   "link": "http://mujegpalya.hu/?lang_id=2",
+   "price": "Ticket + skate rental, see site"
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [
+    {
+     "id": "36wl6LtIOT0",
+     "label": "Budapest Christmas light tram"
+    }
+   ],
+   "artists": [],
+   "id": "light-tram",
+   "time": "From ~16:00 daily",
+   "title": "Christmas Light Tram",
+   "genre": "Activity",
+   "score": 4.0,
+   "venue": "BKK festive fleet",
+   "area": "Danube bank, Pest",
+   "addr": "Tram 2: Jászai Mari tér – Közvágóhíd",
+   "lineup": "Vintage trams covered in LED lights",
+   "desc": "Ride the glowing tram along the Danube past Parliament. The line changes by day, so check the BKK schedule for which day it is on tram 2.",
+   "link": "https://bkk.hu/unnepijaratok",
+   "price": "Regular BKK ticket"
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [],
+   "artists": [],
+   "id": "cruise",
+   "time": "Evening departures",
+   "title": "Danube evening cruise with drinks",
+   "genre": "Activity",
+   "score": 3.9,
+   "venue": "Danube cruises",
+   "area": "Pest riverside",
+   "addr": "Departures from the Pest docks",
+   "lineup": "1-hour night cruise or unlimited prosecco cruise",
+   "desc": "Parliament, the castle and the bridges lit up from the water. Sit outside on deck for the view, it is cold.",
+   "link": "https://thebettervacation.com/budapest-night-cruise/",
+   "price": "From ~€15 (1 h) · prosecco cruise ~€25"
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [],
+   "artists": [],
+   "id": "pub-crawl",
+   "time": "Nightly from 21:30",
+   "title": "Budapest Ruin Bar Pub Crawl",
+   "genre": "Pub crawl",
+   "score": 3.9,
+   "venue": "Meet at Becketts Irish Bar",
+   "area": "Liszt Ferenc tér, District VI",
+   "addr": "Liszt Ferenc tér 11",
+   "lineup": "Ruin bars + club entry, free shots, guide",
+   "desc": "Easiest way to get a party going on a Tuesday. A group hops through the ruin bars and ends at a club.",
+   "link": "https://www.expedia.com/things-to-do/the-original-budapest-pub-crawl-one-hour-open-bar-free-shots.a845431.activity-details",
+   "price": "From ~$12 online + optional open bar"
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [],
+   "artists": [],
+   "id": "morrisons",
+   "time": "18:00–05:00",
+   "title": "Morrison's 2",
+   "genre": "Club night",
+   "score": 3.8,
+   "venue": "Morrison's 2",
+   "area": "Grand Boulevard, District V",
+   "addr": "Szent István krt. 11",
+   "lineup": "7 dance floors · Tue: Bachata Baby Party 19:00–01:00",
+   "desc": "Big, cheap mega-club that is busy Monday to Saturday. One of the few places with real dance floors midweek.",
+   "link": "https://welovebudapest.com/en/venue/morrison-s-2",
+   "price": "Entry varies · cheap drink deals"
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [],
+   "artists": [],
+   "id": "360-bar",
+   "time": "Till 00:00",
+   "title": "360 Bar rooftop",
+   "genre": "Bar",
+   "score": 4.1,
+   "venue": "360 Bar",
+   "area": "Andrássy út, District VI",
+   "addr": "Andrássy út 39",
+   "lineup": "Rooftop with full city panorama",
+   "desc": "Drinks over the whole skyline. Their famous winter igloos are not confirmed for this season yet, so check before you go.",
+   "link": "https://therooftopguide.com/rooftop-bars-in-budapest/360-bar.html",
+   "price": "Cocktails ~4,900–5,250 HUF"
+  },
+  {
+   "date": "2026-12-15",
+   "end": "2026-12-16",
+   "vids": [],
+   "artists": [],
+   "id": "doboz",
+   "time": "Tue 17:00–02:00 · Wed till late",
+   "title": "Doboz",
+   "genre": "Bar",
+   "score": 3.7,
+   "venue": "Doboz",
+   "area": "Jewish Quarter, District VII",
+   "addr": "Klauzál u. 10",
+   "lineup": "Ruin bar and club, King Kong in the garden",
+   "desc": "Ruin bar with a proper dance floor. Closed Sunday and Monday, open both your nights.",
+   "link": "https://hungaryunlocked.com/budapest-stag-hen-party-bars-local-guide/",
+   "price": "Usually free entry"
   }
  ],
  "slug": "budapest",
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }
